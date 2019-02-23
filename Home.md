@@ -11,7 +11,8 @@ The KDL Practice Script helps Kirby's Dream Land speedrunners with practicing RN
 * Download the latest release of KDL Practice Script (coming soon!)
 
 ## More Information
-* User guide
+* [User guide](https://github.com/sornerol/kdl-practice/wiki/User-Guide)
+* [Explanation of RNG Manipulation](https://github.com/sornerol/kdl-practice/wiki/Explanation-of-RNG-Manipulation)
 * [Planned Features](https://github.com/sornerol/kdl-practice/wiki/Planned-Features)
 * Changelog
 * [Issues](https://github.com/sornerol/kdl-practice/issues)
