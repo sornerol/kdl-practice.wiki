@@ -12,44 +12,28 @@ The script *should* work with both the US and Japanese versions of KDL, but I've
 1. Navigate to the folder where BizHawk is stored on your computer.
 1. Place the **kdl_rng_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
 
-
-# Loading the Script
+# Loading the script
 1. Open your Kirby's Dream Land ROM.
 1. In BizHawk, go to **Tools > Lua Console**.
 1. In the Lua Console window, click the **Open** icon. Choose **kdl_rng_practice.lua**.
 
-
----Using the script:
-The overlay will show how close you are to an RNG checkpoint. It also shows how many changes to the RNG seed have taken place since the game started.
+# Working with the script
+The overlay will show how close you are to an RNG checkpoint. It also shows how many times the RNG seed has changed since the game started.
 
 The script relies on BizHawk's framecount to determine how to find the next seed in the RNG progression, so it is important to use a hard reset/core reboot when resetting to the beginning. Using a soft reset (A+B+Sel+Start) will cause the script to crash (see below for recovering from a crash).
 
+# Setting checkpoints
+The script reads checkpoints from the **kdl_checkpoints.txt** file in BizHawk's **Lua** subfolder. Each checkpoint uses two lines:
 
----About checkpoints:
-Checkpoints are stored in the kdl_checkpoints.txt file. Each checkpoint uses two lines:
+`<seed_number>`
 
-<Seed number>
-<Checkpoint description>
+`<checkpoint_description>`
 
-The seed number corresponds to the "RNG Seed #" displayed on the overlay. The checkpoint description is the text displayed on screen for that checkpoint.
+`seed_number` corresponds to the "RNG Seed #" displayed on the overlay. `checkpoint_description` is the text displayed on screen for that checkpoint.
 
-If you decide to change any checkpoints, I recommend making a backup of the kdl_checkpoints.txt file in case you ever need to revert to the default checkpoints.
+I have included the checkpoints I use for practicing RNG manipulation. Since your playstyle is probably different than mine, you may want to find checkpoints that work within the route you already use. To set your own checkpoints, open up **kdl_checkpoints.txt** in your favorite text editor. Checkpoints should be entered in numerical order. After you save the checkpoints file, you'll need to reload the script (click the **Reload Script** button in the Lua Console). If you decide to change any checkpoints, I recommend making a backup of **kdl_checkpoints.txt** in case you ever need to revert to the default checkpoints.
 
+# Error recovery
+The practice script still contains bugs that may make it crash. These crashes usually happen as a result of using savestates or the rewind functionality of BizHawk. In most cases, you can click the **Reload Script** or **Toggle Script** icon in the Lua Console window to restart the script. If that doesn't work, hard reset the game, then reload the script as above. If that *still* doesn't work, restart BizHawk and reload KDL and the practice script.
 
----Manipulating RNG:
-RNG manipulation in KDL involves intentionally causing the RNG function to be called a set number of times. The script monitors this and shows you how many calls have been made.
-
-RNG calls happen on certain in-game events:
-Star flashes on the title screen.
-Bonking into the scenery (causing a star to shoot out from Kirby)
-Inhaling (causes multiple calls)
-Enemy behavior (i.e. boss fights)
-Destroying an enemy
-
-
----Errors:
-The practice script still contains bugs that may make it crash. These crashes usually happen as a result of using savestates or the rewind functionality of BizHawk. In most cases, you can click the Reload Script or Toggle Script icon in the Lua Console window to restart the script.
-
-
----Changelog
-v.1.0 (current): Initial release.
+If you experience problems with the script, please be sure to [submit an issue](https://github.com/sornerol/kdl-practice/issues) so I can look into it.
