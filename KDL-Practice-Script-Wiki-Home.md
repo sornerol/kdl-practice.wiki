@@ -1,4 +1,3 @@
-# KDL Practice Script Wiki
 The KDL Practice Script helps Kirby's Dream Land speedrunners with practicing RNG manipulation (more features planned soon). It is a Lua script for the BizHawk emulator.
 
 ## Features
@@ -10,3 +9,8 @@ The KDL Practice Script helps Kirby's Dream Land speedrunners with practicing RN
 * Download the latest release of [BizHawk](http://tasvideos.org/BizHawk.html).
 * Acquire a copy of the Kirby's Dream Land ROM (the script is tested with the US version, but the Japanese one should work. Please let me know if it doesn't).
 * Download the latest release of KDL Practice Script (coming soon!)
+
+## More Information
+* Planned Features
+* Changelog
+* [Issues](https://github.com/sornerol/kdl-practice/issues)
