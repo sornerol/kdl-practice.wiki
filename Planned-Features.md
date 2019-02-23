@@ -7,3 +7,6 @@ KDL Practice Script was originally written to practice RNG manipulation in Kirby
 
 # Other potential features
 * Create and edit checkpoints within the script.
+
+# Request a feature
+If you have a feature request for KDL Practice Script, use the [Issues](https://github.com/sornerol/kdl-practice/issues) tab to let me know.
