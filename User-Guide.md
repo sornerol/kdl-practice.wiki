@@ -1,0 +1,55 @@
+# Purpose of KDL Practice Script
+This practice script is used to help in learning RNG manipulation techniques for Kirby's Dream Land. I plan to add more features to assist with practicing other tricks in the game as well.
+
+# Prerequisites
+To use KDL Practice Script, you'll need:
+* The latest version of [BizHawk](http://tasvideos.org/BizHawk.html).
+* Kirby's Dream Land ROM (use your favorite search engine)
+
+The script *should* work with both the US and Japanese versions of KDL, but I've only tested on the US version. Please [submit an issue](https://github.com/sornerol/kdl-practice/issues) if you experience problems using the Japanese ROM.
+
+# Installation
+1. Navigate to the folder where BizHawk is stored on your computer.
+1. Place the **kdl_rng_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
+
+
+# Loading the Script
+1. Open your Kirby's Dream Land ROM.
+1. In BizHawk, go to **Tools > Lua Console**.
+1. In the Lua Console window, click the **Open** icon. Choose **kdl_rng_practice.lua**.
+
+
+---Using the script:
+The overlay will show how close you are to an RNG checkpoint. It also shows how many changes to the RNG seed have taken place since the game started.
+
+The script relies on BizHawk's framecount to determine how to find the next seed in the RNG progression, so it is important to use a hard reset/core reboot when resetting to the beginning. Using a soft reset (A+B+Sel+Start) will cause the script to crash (see below for recovering from a crash).
+
+
+---About checkpoints:
+Checkpoints are stored in the kdl_checkpoints.txt file. Each checkpoint uses two lines:
+
+<Seed number>
+<Checkpoint description>
+
+The seed number corresponds to the "RNG Seed #" displayed on the overlay. The checkpoint description is the text displayed on screen for that checkpoint.
+
+If you decide to change any checkpoints, I recommend making a backup of the kdl_checkpoints.txt file in case you ever need to revert to the default checkpoints.
+
+
+---Manipulating RNG:
+RNG manipulation in KDL involves intentionally causing the RNG function to be called a set number of times. The script monitors this and shows you how many calls have been made.
+
+RNG calls happen on certain in-game events:
+Star flashes on the title screen.
+Bonking into the scenery (causing a star to shoot out from Kirby)
+Inhaling (causes multiple calls)
+Enemy behavior (i.e. boss fights)
+Destroying an enemy
+
+
+---Errors:
+The practice script still contains bugs that may make it crash. These crashes usually happen as a result of using savestates or the rewind functionality of BizHawk. In most cases, you can click the Reload Script or Toggle Script icon in the Lua Console window to restart the script.
+
+
+---Changelog
+v.1.0 (current): Initial release.
