@@ -10,12 +10,12 @@ The script *should* work with both the US and Japanese versions of KDL, but I've
 
 # Installation
 1. Navigate to the folder where BizHawk is stored on your computer.
-1. Place the **kdl_rng_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
+1. Place the **kdl_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
 
 # Loading the script
 1. Open your Kirby's Dream Land ROM.
 1. In BizHawk, go to **Tools > Lua Console**.
-1. In the Lua Console window, click the **Open** icon. Choose **kdl_rng_practice.lua**.
+1. In the Lua Console window, click the **Open** icon. Choose **kdl_practice.lua**.
 
 # Working with the script
 The overlay will show how close you are to an RNG checkpoint. It also shows how many times the RNG seed has changed since the game started.
