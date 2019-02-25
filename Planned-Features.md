@@ -4,6 +4,7 @@ KDL Practice Script was originally written to practice RNG manipulation in Kirby
 * Display whether TAS spit is charged.
 * Choose checkpoint file.
 * Set starting level and RNG seed.
+* Turn off display within the script (to practice hitting RNG seeds with in-game visual cues)
 
 # Other potential features
 * Create and edit checkpoints within the script.
