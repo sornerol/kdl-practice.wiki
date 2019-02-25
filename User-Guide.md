@@ -11,6 +11,9 @@ The script *should* work with both the US and Japanese versions of KDL, but I've
 # Installation
 1. Navigate to the folder where BizHawk is stored on your computer.
 1. Place the **kdl_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
+1. (Optional) I've included a set of savestates. If you wish to use them, copy the contents of the **savestates** folder into **[BizHawk directory]\Gameboy\State**.
+
+*Note: If you're using my savestates, BizHawk will only recognize them if your KDL ROM is named **Kirby's Dream Land (USA, Europe)**. You may need to rename your KDL ROM if it's named something else.*
 
 # Loading the script
 1. Open your Kirby's Dream Land ROM.
