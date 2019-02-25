@@ -18,7 +18,9 @@ The script *should* work with both the US and Japanese versions of KDL, but I've
 1. In the Lua Console window, click the **Open** icon. Choose **kdl_practice.lua**.
 
 # Working with the script
-The overlay will show how close you are to an RNG checkpoint. It also shows how many times the RNG seed has changed since the game started.
+![](https://imgur.com/jMibnJr)
+
+The overlay will show how close you are to an RNG checkpoint (A). It also shows how many times the RNG seed has changed since the game started (B).
 
 The script relies on BizHawk's framecount to determine how to find the next seed in the RNG progression, so it is important to use a hard reset/core reboot when resetting to the beginning. Using a soft reset (A+B+Sel+Start) will cause the script to crash (see below for recovering from a crash).
 
@@ -34,6 +36,7 @@ The script reads checkpoints from the **kdl_checkpoints.txt** file in BizHawk's 
 I have included the checkpoints I use for practicing RNG manipulation. Since your playstyle is probably different than mine, you may want to find checkpoints that work within the route you already use. To set your own checkpoints, open up **kdl_checkpoints.txt** in your favorite text editor. Checkpoints should be entered in numerical order. After you save the checkpoints file, you'll need to reload the script (click the **Reload Script** button in the Lua Console). If you decide to change any checkpoints, I recommend making a backup of **kdl_checkpoints.txt** in case you ever need to revert to the default checkpoints.
 
 # Error recovery
+![](https://imgur.com/FX43pzA)
 The practice script still contains bugs that may make it crash. These crashes usually happen as a result of using savestates or the rewind functionality of BizHawk. In most cases, you can click the **Reload Script** or **Toggle Script** icon in the Lua Console window to restart the script. If that doesn't work, hard reset the game, then reload the script as above. If that *still* doesn't work, restart BizHawk and reload KDL and the practice script.
 
 If you experience problems with the script, please be sure to [submit an issue](https://github.com/sornerol/kdl-practice/issues) so I can look into it.
