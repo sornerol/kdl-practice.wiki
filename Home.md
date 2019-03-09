@@ -7,7 +7,7 @@ The KDL Practice Script helps Kirby's Dream Land speedrunners with practicing RN
 
 ## Getting Started
 * Download the latest release of [BizHawk](http://tasvideos.org/BizHawk.html).
-* Acquire a copy of the Kirby's Dream Land ROM (the script is tested with the US version, but the Japanese one should work. Please let me know if it doesn't).
+* Acquire a copy of the Kirby's Dream Land ROM. This script works with any valid KDL ROM.
 * [Download the latest release of KDL Practice Script](https://github.com/sornerol/kdl-practice/releases)
 
 ## More Information
