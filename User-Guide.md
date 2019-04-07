@@ -6,12 +6,12 @@ To use KDL Practice Script, you'll need:
 * The latest version of [BizHawk](http://tasvideos.org/BizHawk.html).
 * Kirby's Dream Land ROM (use your favorite search engine)
 
-The script *should* work with both the US and Japanese versions of KDL, but I've only tested on the US version. Please [submit an issue](https://github.com/sornerol/kdl-practice/issues) if you experience problems using the Japanese ROM.
+The script works with any valid Japanese or English Kirby's Dream Land ROM
 
 # Installation
 1. Navigate to the folder where BizHawk is stored on your computer.
 1. Place the **kdl_practice.lua** script inside the **Lua** subfolder along with the **kdl_checkpoints.txt** file.
-1. (Optional) I've included a set of savestates. If you wish to use them, copy the contents of the **savestates** folder into **[BizHawk directory]\Gameboy\State**.
+1. (Optional) I've included a set of savestates for use in the Gambatte core. If you wish to use them, copy the contents of the **savestates** folder into **[BizHawk directory]\Gameboy\State**.
 
 *Note: If you're using my savestates, BizHawk will only recognize them if your KDL ROM is named **Kirby's Dream Land (USA, Europe)**. You may need to rename your KDL ROM if it's named something else.*
 
@@ -20,18 +20,19 @@ The script *should* work with both the US and Japanese versions of KDL, but I've
 1. In BizHawk, go to **Tools > Lua Console**.
 1. In the Lua Console window, click the **Open** icon. Choose **kdl_practice.lua**.
 
+*Note: Starting with v1.1.0, it is no longer necessary to load the KDL ROM before the practice script. The script will function properly regardless of what order the ROM and script are loaded in.*
+
 # Working with the script
 ![KDL Practice Script in BizHawk](https://i.imgur.com/jMibnJr.png)
 
-The overlay will show how close you are to an RNG checkpoint (A). It also shows how many times the RNG seed has changed since the game started (B).
+The overlay will show how close you are to an RNG checkpoint (A). It also shows how many times the RNG seed has changed since the game started (B). Finally, the overlay will turn red when Kirby is able to spit. This is useful for practicing TAS spits.
 
 The script relies on BizHawk's framecount to determine how to find the next seed in the RNG progression, so it is important to use a hard reset/core reboot when resetting to the beginning. Using a soft reset (A+B+Sel+Start) will cause the script to crash (see below for recovering from a crash).
 
 # Setting checkpoints
 The script reads checkpoints from the **kdl_checkpoints.txt** file in BizHawk's **Lua** subfolder. Each checkpoint uses two lines:
 
-`<seed_number>`
-
+`<seed_number>`  
 `<checkpoint_description>`
 
 `seed_number` corresponds to the "RNG Seed #" displayed on the overlay. `checkpoint_description` is the text displayed on screen for that checkpoint.
