@@ -1,8 +1,7 @@
 KDL Practice Script was originally written to practice RNG manipulation in Kirby's Dream Land. After helping other runners learn some of the advanced tricks in the game, I decided that it would be a good idea to expand the script to help with other aspects of KDL speedrunning.
 
 # Features coming soon
-* Display whether TAS spit is charged.
-* Choose checkpoint file.
+* Choose checkpoint file (useful for having separate checkpoint sets for different speedrun categories).
 * Set starting level and RNG seed.
 * Turn off display within the script (to practice hitting RNG seeds with in-game visual cues).
 
