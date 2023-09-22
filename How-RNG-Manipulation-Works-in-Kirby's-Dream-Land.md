@@ -4,7 +4,7 @@ The random number generator in Kirby's Dream Land isn't random at all (this is t
 Kirby's Dream Land (like many other retro console games) uses the same initial seed when the game starts. This means that KDL will always generate "random" numbers in the exact same order. Because KDL only changes the RNG seed on certain events, we can enter boss fights and other critical moments on a RNG seed that is known to produce a desired behavior.
 
 # How RNG Works in KDL
-The RNG seed is stored in two bytes of RAM (0xD02F - 0xD030). When the game starts, either from a hard reset or soft reset, the RNG seed is initialized to the same number every time.
+The RNG seed is stored in two bytes of RAM (0xD02F - 0xD031). When the game starts, either from a hard reset or soft reset, the RNG seed is initialized to the same number every time.
 
 The RNG seed changes when the game needs to generate a random number. Random numbers are generated for these in-game actions:
 * The flashing stars on the title screen
